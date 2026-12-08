@@ -1,1 +1,20 @@
 onboarding = false
+
+[ui]
+pane_gaps = false
+#hide_tab_bar_when_single_tab = true
+tab_bar_position = "bottom"
+window_title = "{workspace}: {terminal_title}"
+sidebar_start_collapsed = true
+
+
+[terminal]
+new_cwd = "follow"
+
+[keys]
+reload_config = "prefix+r"
+rename_tab = "prefix+shift+r"
+copy_mode = "prefix+["
+split_vertical = ["prefix+|", "prefix+%", "prefix+backslash"]
+split_horizontal = ["prefix+minus", 'prefix+"', "prefix+_"]
+
