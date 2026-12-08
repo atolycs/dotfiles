@@ -2,10 +2,14 @@ onboarding = false
 
 [ui]
 pane_gaps = false
-#hide_tab_bar_when_single_tab = true
+hide_tab_bar_when_single_tab = true
 tab_bar_position = "bottom"
 window_title = "{workspace}: {terminal_title}"
 sidebar_start_collapsed = true
+sidebar_width = 20
+
+[ui.sidebar.agents.rows_by_agent]
+claude = [["state_icon", "machine", "workspace", "tab"], ["terminal_title_stripped"]]
 
 
 [terminal]
@@ -17,4 +21,10 @@ rename_tab = "prefix+shift+r"
 copy_mode = "prefix+["
 split_vertical = ["prefix+|", "prefix+%", "prefix+backslash"]
 split_horizontal = ["prefix+minus", 'prefix+"', "prefix+_"]
+goto = "prefix+u"
+open_notification_target = "prefix+shift+o"
 
+[[keys.command]]
+key = "prefix+o"
+type = "shell"
+command = 'open $"HEADR_ACTIVE_PANE_CWD"'
